@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<!--dear Mr Tekin i promise i wrote all the comments myself, mainly to help me remember what each thing does if it was not obv for me -->
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Mountain Nepal</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <nav>
+            <a href="#menu" data-text="menu"></a>
+            <a href="#story" data-text="story"></a>
+        </nav>
+
+        <a href="index.html"><img src="logo.png" alt="Mountain Nepal" width="360"></a>
+
+        <nav>
+            <a class="order_button" href="tel:+43000000000" data-text="call"></a>
+            <div style="font-size: 1.5rem">
+                <a href="#" data-lang="en">EN</a>
+                <span>/</span>
+                <a href="#" data-lang="de">DE</a>
+            </div>
+        </nav>
+    </header>
+
+    <section id="menu">
+        <div class="menu-header">
+            <h2 data-text="menu_title"></h2>
+            <p data-text="menu_subtitle"></p>
+        </div>
+
+        <div class="menu-tabs" role="tablist" aria-label="Menu categories">
+            <button class="menu-tab active" type="button" data-tab="all" data-text="tab_all"></button>
+            <button class="menu-tab" type="button" data-tab="starters" data-text="tab_starters"></button>
+            <button class="menu-tab" type="button" data-tab="momos-thali" data-text="tab_momos_thali"></button>
+            <button class="menu-tab" type="button" data-tab="mains" data-text="tab_mains"></button>
+            <button class="menu-tab" type="button" data-tab="sides-desserts" data-text="tab_sides_desserts"></button>
+            <button class="menu-tab" type="button" data-tab="drinks" data-text="tab_drinks"></button>
+        </div>
+
+        <div id="menu-panels"></div> <!-- script.js builds the menu in here -->
+    </section>
+
+    <section id="story">
+        <div class="story-card">
+            <h2 data-text="story_heading"></h2>
+            <img src="about.jpg" alt="Two sisters of Mountain Nepal" class="story-photo">
+            <p class="story-tagline" data-text="story_tagline"></p>
+            <p data-text="story_p1"></p>
+            <p data-text="story_p2"></p>
+            <p data-text="story_p3"></p>
+            <p class="story-closing" data-text="story_closing"></p>
+        </div>
+    </section>
+
+    <section id="homepage">
+        <div class="home">
+            <h1 style="font-size: 3rem; font-weight: 1000; color: #ea7f22;" data-text="home_title"></h1>
+            <div>
+                <h2 style="font-size: 2.5rem; font-weight: 1000;" data-text="home_hours_title"></h2>
+                <h3 style="font-size: 1.5rem; font-weight: 700;" data-text="home_mon_sat"></h3>
+                <p style="font-size: 1.25rem; font-weight: 700;">11:30 - 14:00</p>
+                <p style="font-size: 1.25rem; font-weight: 700;">18:00 - 22:00</p>
+                <h3 style="font-size: 1.5rem; font-weight: 700;" data-text="home_sun_holidays"></h3>
+                <p style="font-size: 1.25rem; font-weight: 700;">18:00 - 22:00</p>
+            </div>
+            <a class="menu_button" href="#menu" data-text="home_menu_btn"></a>
+            <a class="location_button" href="https://maps.app.goo.gl/gtJZwzmohj9hhqJHA" data-text="home_location_btn"></a>
+        </div>
+
+        <div class="slider">
+            <div class="slides">
+                <img src="pictures/pic1.jpg" alt="Slide 1">
+                <img src="pictures/pic2.png" alt="Slide 2">
+                <img src="pictures/pic3.jpg" alt="Slide 3">
+                <img src="pictures/pic4.jpg" alt="Slide 4">
+                <img src="pictures/pic5.jpg" alt="Slide 5">
+                <img src="pictures/pic6.jpg" alt="Slide 6">
+                <img src="pictures/pic7.jpg" alt="Slide 7">
+                <img src="pictures/pic8.jpg" alt="Slide 8">
+            </div>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
