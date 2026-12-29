@@ -172,9 +172,6 @@ section:target ~ #homepage {
   display: none;
 }
 
-.menu-panel.active {
-  display: block;
-}
 
 .menu-category {
   color: #e5c158;
