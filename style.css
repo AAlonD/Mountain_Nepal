@@ -285,3 +285,47 @@ section:target ~ #homepage {
   color: #e5c158;
   text-align: center;
 }
+
+@media (max-width: 900px) {
+  header {
+    position: static;
+    flex-direction: column;
+    gap: 0.75rem;
+    padding: 0.75rem 1rem;
+    background: #062c10;
+  }
+
+  header > a {
+    order: -1;
+  }
+
+  header img {
+    width: 100%;
+    max-width: 260px;
+    height: auto;
+  }
+
+  nav {
+    flex: none;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1rem;
+  }
+
+  .home,
+  #menu,
+  #story {
+    padding-top: 2rem;
+  }
+
+  .dish-name {
+    min-width: 0;
+    overflow-wrap: anywhere;
+  }
+
+  .price {
+    white-space: normal;
+    text-align: right;
+    max-width: 45%;
+  }
+}
