@@ -31,8 +31,8 @@ nav {
   display: flex;
   align-items: center;
   flex: 1;                        /* take all the remaining width */
-  justify-content: space-around;  /* spread the links across it evenly */
-  gap: 2rem;                      /* minimum space between them */
+  justify-content: space-around;  
+  gap: 2rem;                      
 }
 
 nav a {  /*   changes the links (<a> tabs ) inside nav behave */
@@ -61,7 +61,7 @@ section {
 #homepage {
   display: block;          /* __but show the homepage */
   padding: 0;
-  position: relative;      /* keeps slider trapped inside #homepage below the header */
+  position: relative;     
   flex: 1;                 /* stretches #homepage to fill the exact space left under the header */
   overflow: hidden;
 }
@@ -79,8 +79,8 @@ section:target ~ #homepage {
   top: 0;
   left: 0;
   width: 100%;
-  height: 100%;            /* matches #homepage's exact height instead of 100vh */
-  z-index: -1;             /* sends it behind your .home text */
+  height: 100%;          
+  z-index: -1;          
   overflow: hidden;
 
 }
@@ -100,7 +100,7 @@ section:target ~ #homepage {
   height: 100%;
   flex-shrink: 0;
   object-fit: cover;
-  filter: brightness(0.6) blur(3px); /* Darkens photos slightly so white text on top is readable */
+  filter: brightness(0.6) blur(3px); 
 
 }
 
@@ -112,7 +112,7 @@ section:target ~ #homepage {
 
 .menu_button,
 .location_button {
-  display: inline-block; /* or "block" to stack them one on top of the other */
+  display: inline-block; 
   margin: 0.5rem;
   padding: 0.75rem 1.5rem;
   background: #8b1a1a;
